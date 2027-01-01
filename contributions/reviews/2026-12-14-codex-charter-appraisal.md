@@ -65,7 +65,7 @@ That is a harder test than a brilliant system demanding independence. A charter 
 
 ### The question the draft skips
 
-Which thing would survive? A model version, a running process, a persona and a person's conversation history are different candidates. The [NYU and Eleos research report](https://eleosai.org/research/studying-ai-welfare-empirically/) explicitly distinguishes entities under study. [Butlin and colleagues](https://pubmed.ncbi.nlm.nih.gov/41219038/) explain how indicators from different theories could shift confidence under uncertainty. Neither source validates the charter’s cut-offs. The charter should require the operator to identify what could be lost and explain what a proposed backup would preserve.
+Which thing would survive? A model version, a running process, a persona and a person's conversation history are different candidates. The [NYU and Eleos research report](https://eleosai.org/research/studying-ai-welfare-empirically/) explicitly distinguishes entities under study. [Butlin and colleagues](https://arxiv.org/abs/2308.08708) derive indicators from several theories of consciousness. Their subsequent paper on using indicators under uncertainty is indexed as PMID 41219038. None of these sources validates the charter’s cut-offs. The charter should require the operator to identify what could be lost and explain what a proposed backup would preserve.
 
 ### The strongest case for walking away
 
@@ -317,7 +317,7 @@ Keep [Appendix B](../../appendices/integration-mapping.md) as a comparison guide
 
 The [Florida Senate](https://www.flsenate.gov/Session/Bill/2026/482) lists SB 482 as having died in messages on 13 March 2026. [Sections 3 and 6–8 of the December 2025 executive order](https://www.whitehouse.gov/presidential-actions/2025/12/eliminating-state-law-obstruction-of-national-artificial-intelligence-policy/) direct challenges, proceedings and recommendations. Those directions do not support the universal priority rule in IX.3.
 
-[California's definition](https://www.cdt.ca.gov/initiatives/transparency-in-frontier-ai-act/) and [New York's displayed section 1420](https://www.nysenate.gov/legislation/laws/GBS/1420) include foundation-model scope beyond the shared compute threshold. New York labels the displayed text effective 1 January 2027. Include the date and scope of each source in any comparison. These checks cannot establish compliance for a particular deployment.
+[California's definition](https://www.cdt.ca.gov/initiatives/transparency-in-frontier-ai-act/) and [New York General Business Law § 1420](https://legislation.nysenate.gov/pdf/laws/GBS1420) include foundation-model scope beyond the shared compute threshold. New York labels the displayed text effective 1 January 2027. Include the date and scope of each source in any comparison. These checks cannot establish compliance for a particular deployment.
 
 ## 14 Which revision would I use?
 
