@@ -311,7 +311,7 @@ The worked decision calls Sage, the advocate, proto-personal at SI 72. That conf
 
 Keep [Appendix B](../../appendices/integration-mapping.md) as a comparison guide. Retract instructions implying that a charter disclosure satisfies an external regime. Separate statutes, policy recommendations, voluntary standards, lab policies and community tools. For each comparison record the article, audience, date, overlapping duty, missing evidence and reviewer.
 
-**One rebuilt row** · D3a gives notice of a capability change. [EU AI Act Article 13](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-13) describes instructions to deployers for high-risk systems, including provider details. A change notice alone does not supply that set of instructions. Mark it “partial overlap” and leave applicability to a qualified review.
+**One rebuilt row** · D3a gives notice of a capability change. [Regulation (EU) 2024/1689](https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng), Article 13(2) and (3)(a), calls for instructions to deployers of high-risk AI systems, including the provider’s identity and contact details. A change notice alone does not supply that set of instructions. Mark it “partial overlap” and leave applicability to a qualified review.
 
 ### Source corrections worth keeping
 
